@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boutique das Carnes e Conveniência Joia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header class="cabecalho">  
+     
+    <div class="carrinho">
+  <img src="imagens_projeto_acougue/Carrinho/car3.png" alt="Carrinho de Compras">
+    </div>
+
+    <h1 class="titulo-site">Boutique das Carnes e Conveniência Joia</h1>
+
+    <div class="logo">
+      <img src="imagens_projeto_acougue/Apresentacao/imagem.logo.joia.jpeg.png" alt="Logo da Boutique">
+    </div>
+  </header>
+
+  <!-- Carrinho (adicionado) -->
+  <div id="carrinho-container" style="display:none; position:fixed; top:80px; right:20px; background:#fff; border:1px solid #ccc; padding:20px; z-index:1000; max-width:300px; box-shadow:0 2px 8px rgba(0,0,0,0.2);">
+    <h2>Seu Carrinho</h2>
+    <ul id="lista-carrinho" style="list-style:none; padding:0;"></ul>
+    <button id="btn-finalizar" style="margin-top:10px;">Finalizar Pedido</button>
+
+    <!-- Botão Finalizar Pedido -->
+<button id="btn-finalizar" style="margin:10px; padding:10px; background:#28a745; color:#fff; border:none; border-radius:5px; cursor:pointer;">
+  Finalizar Pedido
+</button>
+
+<!-- Modal para dados do cliente -->
+<div id="form-cliente" style="display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:#fff; padding:20px; border:1px solid #ccc; border-radius:10px;">
+  <h3>Dados do Cliente</h3>
+  <input type="text" id="cliente-nome" placeholder="Nome" style="display:block; margin:10px 0; width:100%; padding:8px;">
+  <input type="text" id="cliente-telefone" placeholder="Telefone" style="display:block; margin:10px 0; width:100%; padding:8px;">
+  <input type="text" id="cliente-endereco" placeholder="Endereço" style="display:block; margin:10px 0; width:100%; padding:8px;">
+  <button id="btn-confirmar" style="background:#007bff; color:#fff; padding:10px; border:none; border-radius:5px; cursor:pointer;">Confirmar Pedido</button>
+  <button id="btn-cancelar" style="background:#dc3545; color:#fff; padding:10px; border:none; border-radius:5px; cursor:pointer;">Cancelar</button>
+</div>
+
+
+
+  </div>
+
+  <!-- Menu de categorias -->
+  <nav class="menu">
+    <a href="#bovino">Bovino</a>
+    <a href="#suino">Suíno</a>
+    <a href="#frango">Frango</a>
+    <a href="#Rotisseria">Rotisseria</a>
+    <a href="#Conveniencia">Conveniencia</a>
+  </nav>
+
+  <!-- Galeria de fotos da loja -->
+  <section class="galeria-internas">
+    <img src="imagens_projeto_acougue/Apresentacao/imagemloja.jpeg.jpeg" alt="Ambiente">
+    <img src="imagens_projeto_acougue/Apresentacao/interna1.jpeg.jpeg" alt="Ambiente">
+    <img src="imagens_projeto_acougue/Apresentacao/interna2.jpeg.jpeg" alt="Ambiente">
+    <img src="imagens_projeto_acougue/Apresentacao/interna3.jpeg.jpeg" alt="Ambiente">
+    <img src="imagens_projeto_acougue/Apresentacao/interna4.jpeg.jpeg" alt="Ambiente">
+    <img src="imagens_projeto_acougue/Apresentacao/interna5.jpeg" alt="Ambiente">
+  </section>
+<!--*****************************************************************************************************-->
+  <!-- Seção Bovino -->
+  <section id="bovino" class="secao-carnes">
+    <h2>Cortes Bovinos</h2>
+    <div class="produtos">
+      <!-- Produto 1 -->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Carne_Primeira/Contra-file.jpeg" alt="Contrafilé">
+        <h3>Contra Filé</h3>
+        <p class="preco">R$ 64,98 / kg</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Corte para Churrasco</option>
+          <option value="bife">Corte para Bife</option>
+        </select>
+
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+
+
+      <!-- Produto 3 -->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Carne_Primeira/Picanha.jpeg" alt="Picanha">
+        <h3>Picanha</h3>
+        <p class="preco">R$ 79,98 / kg</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Corte para Churrasco</option>
+          <option value="bife">Corte para Bife</option>
+        </select>
+
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+
+      <!-- Produto 4 -->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Carne_Primeira/maminha.jpeg" alt="maminha">
+        <h3>Maminha</h3>
+        <p class="preco">R$ 57,98 / kg</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Corte para Churrasco</option>
+          <option value="bife">Corte para Bife</option>
+        </select>
+
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+      <!-- Produto 5 -->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Carne_Primeira/Fraudinha.jpeg" alt="Fraudinha">
+        <h3>Fraudinha</h3>
+        <p class="preco">R$ 49,98 / kg</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Corte para Churrasco</option>
+          <option value="bife">Corte para Bife</option>
+        </select>
+
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+      <!-- Produto 6 -->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Carne_Primeira/Filet-mignon.Jpeg" alt="Filet-mignon">
+        <h3>Filet-mignon</h3>
+        <p class="preco">R$ 99,98 / kg</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Corte para Churrasco</option>
+          <option value="bife">Corte para Bife</option>
+        </select>
+
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+      
+
+      <!-- Produto 7 -->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Carne_Primeira/Costela-PA.jpeg" alt="Costela-PA">
+        <h3>Costela-PA</h3>
+        <p class="preco">R$ 25,98 / kg</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Corte para Churrasco</option>
+          <option value="bife">Corte para Bife</option>
+        </select>
+
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+
+      <!-- Produto 8 -->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Carne_Primeira/Costela-Ripa.jpeg" alt="Costela-Ripa">
+        <h3>Costela-Ripa</h3>
+        <p class="preco">R$ 22,98 / kg</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Corte para Churrasco</option>
+          <option value="bife">Corte para Bife</option>
+        </select>
+
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+
+      <!-- Produto 9 -->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Carne_Primeira/Coxao-mole.jpeg" alt="Coxao-mole">
+        <h3>Coxao-mole</h3>
+        <p class="preco">R$ 57,98 / kg</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Corte para Churrasco</option>
+          <option value="bife">Corte para Bife</option>
+        </select>
+
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+      <!-- Produto 10 -->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Carne_Primeira/Coxao-Duro.jpeg" alt="Coxao-Duro">
+        <h3>Coxao-Duro</h3>
+        <p class="preco">R$ 55,98 / kg</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Corte para Churrasco</option>
+          <option value="bife">Corte para Bife</option>
+        </select>
+
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+
+      <!-- Produto 11 -->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Carne_Primeira/Patinho.jpeg" alt="Patinho">
+        <h3>Patinho</h3>
+        <p class="preco">R$ 56,98 / kg</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Corte para Churrasco</option>
+          <option value="bife">Corte para Bife</option>
+        </select>
+
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+      
+
+      <!-- Copiar e colar estrutura para outros produtos -->
+      <!-- ... -->
+    </div>
+  </section>
+<!--*****************************************************************************************************-->
+  <!-- Seção Suíno -->
+  <section id="suino" class="secao-carnes">
+    <h2>Cortes Suínos</h2>
+    <div class="produtos">
+      <!-- 10 produtos -->
+
+        <!--produto 1 -->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Carnes_Segunda/Bisteca.jpeg" alt="Bisteca">
+        <h3>Bisteca</h3>
+        <p class="preco">R$ 28,90 / kg</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Corte para Churrasco</option>
+          <option value="bife">Corte para Bife</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+
+      <!--produto 2-->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Carnes_Segunda/Costelinha.jpeg" alt="Costelinha">
+        <h3>Costelinha</h3>
+        <p class="preco">R$ 29,90 / kg</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+      <!--produto 3-->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Carnes_Segunda/file_mignon.webp" alt="file_mignon">
+        <h3>file_mignon</h3>
+        <p class="preco">R$ 33,90 / kg</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+      <!--produto 4-->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Carnes_Segunda/Panceta.jpeg" alt="Panceta">
+        <h3>Panceta</h3>
+        <p class="preco">R$ 29,90 / kg</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+      <!--produto 5-->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Carnes_Segunda/Pernilc_osso.jpeg" alt="Pernilc_osso">
+        <h3>Pernilc_osso</h3>
+        <p class="preco">R$ 21,90 / kg</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+
+      <!--produto 6-->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Carnes_Segunda/PernilS_osso.jpeg" alt="PernilS_osso">
+        <h3>PernilS_osso</h3>
+        <p class="preco">R$ 25,90 / kg</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+      <!--produto 7 -->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Carnes_Segunda/Lombo.jpeg" alt="Lombo">
+        <h3>Lombo</h3>
+        <p class="preco">R$ 29,90 / kg</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+      <!--produto 8-->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Carnes_Segunda/Ling_Fina.jpeg" alt="Ling_Fina">
+        <h3>Ling_Fina</h3>
+        <p class="preco">R$ 29,90 / kg</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+      <!--produto 9-->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Carnes_Segunda/Ling_Apim.jpeg" alt="Ling_Apim">
+        <h3>Ling_Apim</h3>
+        <p class="preco">R$ 22,90 / kg</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+      <!--produto 10-->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Carnes_Segunda/Panceta.jpeg" alt="Panceta">
+        <h3>Panceta</h3>
+        <p class="preco">R$ 29,90 / kg</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+      <!-- repita até 10 -->
+    </div>
+  </section>
+<!--*****************************************************************************************************-->
+  <!-- Seção Frango -->
+  <section id="frango" class="secao-carnes">
+    <h2>Cortes de Frango</h2>
+    <div class="produtos">
+      <!-- 10 produtos -->
+
+        <!-- produtos 1-->
+
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Pasta_Frango/Coracao.jpeg" alt="Coracao">
+        <h3>Coracao</h3>
+        <p class="preco">R$ 29,90 / kg</p>
+         <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+
+      <!-- produtos 2-->
+         <div class="produto">
+        <img src="imagens_projeto_acougue/Pasta_Frango/Coxa_sobre_coxa.jpeg" alt="Coxa_sobre_coxa">
+        <h3>Coxa_sobre_coxa</h3>
+        <p class="preco">R$ 16,90 / kg</p>
+         <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+
+      <!-- produtos 3-->
+         <div class="produto">
+        <img src="imagens_projeto_acougue/Pasta_Frango/Coxinha.jpeg" alt="Coxinha">
+        <h3>Coxinha</h3>
+        <p class="preco">R$ 16,90 / kg</p>
+         <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+      <!-- produtos 4-->
+         <div class="produto">
+        <img src="imagens_projeto_acougue/Pasta_Frango/PeitoC_osso.jpeg" alt="PeitoC_osso">
+        <h3>PeitoC_osso</h3>
+        <p class="preco">R$ 18,90 / kg</p>
+         <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+      <!-- produtos 5-->
+         <div class="produto">
+        <img src="imagens_projeto_acougue/Pasta_Frango/PeitoS_osso.jpeg" alt="PeitoS_osso">
+        <h3>PeitoS_osso</h3>
+        <p class="preco">R$ 26,90 / kg</p>
+         <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+      <!-- produtos 6-->
+         <div class="produto">
+        <img src="imagens_projeto_acougue/Pasta_Frango/Sobre_Coxa.jpeg" alt="Sobre_Coxa">
+        <h3>Sobre_Coxa</h3>
+        <p class="preco">R$ 18,90 / kg</p>
+         <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+      <!-- produtos 7-->
+         <div class="produto">
+        <img src="imagens_projeto_acougue/Pasta_Frango/Tulipa.jpeg" alt="Tulipa">
+        <h3>Tulipa</h3>
+        <p class="preco">R$ 16,90 / kg</p>
+         <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+      <!-- produtos 8-->
+         <div class="produto">
+        <img src="imagens_projeto_acougue/Pasta_Frango/moela.jpeg" alt="moela">
+        <h3>moela</h3>
+        <p class="preco">R$ 16,90 / kg</p>
+         <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+      <!-- produtos 9-->
+         <div class="produto">
+        <img src="imagens_projeto_acougue/Pasta_Frango/figado.jpeg" alt="figado">
+        <h3>figado</h3>
+        <p class="preco">R$ 16,90 / kg</p>
+         <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+      <!-- produtos 10-->
+         <div class="produto">
+        <img src="imagens_projeto_acougue/Pasta_Frango/pe.jpeg" alt="pe">
+        <h3>pe</h3>
+        <p class="preco">R$ 8,90 / kg</p>
+         <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+
+
+
+
+    </div>
+  </section>
+<!--*****************************************************************************************************-->
+  <!-- Seção Rotisseria -->
+  <section id="Rotisseria" class="secao-carnes">
+    <h2>Rotisseria</h2>
+    <div class="produtos">
+
+        <!--Produto 1-->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Rotisseria/Artroz_Grega.jpeg" alt="Artroz_Grega">
+        <h3>Artroz_Grega</h3>
+        <p class="preco">R$ 29,90</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+         <!--Produto 2-->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Rotisseria/Contra_assado.jpeg" alt="Contra_assado">
+        <h3>Contra_assado</h3>
+        <p class="preco">R$ 59,90</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+         <!--Produto 3-->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Rotisseria/maionese.jpeg" alt="maionese">
+        <h3>maionese</h3>
+        <p class="preco">R$ 59,90</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+         <!--Produto 4-->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Rotisseria/Picanha_assada.jpeg" alt="Picanha_assada">
+        <h3>Picanha_assada</h3>
+        <p class="preco">R$ 99,90</p>
+        <label for="corte1">Seleção:</label>
+        <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+
+
+
+
+    </div>
+  </section>
+
+<!--*****************************************************************************************************-->
+   <!-- Seção Conveniencia -->
+  <section id="Conveniencia" class="secao-carnes">
+    <h2>Conveniencia</h2>
+    <div class="produtos">
+
+        <!--Produtos 1-->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Conveniencia/carvao.jpeg" alt="Carvão">
+        <h3>Carvão</h3>
+        <p class="preco">R$ 15,90</p>
+         <label for="corte1">Seleção:</label>
+       <!-- <select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">-->
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+         <!--Produtos 2-->
+      <div class="produto">
+        <img src="imagens_projeto_acougue/Conveniencia/Cerveja.jpeg" alt="Cerveja">
+        <h3>Cerveja</h3>
+        <p class="preco">R$ 15,90</p>
+         <label for="corte1">Seleção:</label>
+        <!--<select id="corte1">
+          <option value="churrasco">Peça Inteira</option>
+          <option value="bife">Pedaços Para Cozinhar</option>
+          <option value="bife">Em Bifes</option>
+        </select>
+        <label for="peso1">Peso (kg):</label>-->
+        <input type="number" id="peso1" step="0.1" min="0.1" max="10">
+        <button class="btn-comprar">Adicionar ao Carrinho</button>
+      </div>
+
+
+
+
+    </div>
+  </section>
+
+
+
+<!--*****************************************************************************************************-->
+  <!-- Sobre -->
+  <section class="sobre">
+    <h2>Sobre Nós</h2>
+    <p>A Boutique das Carnes e Conveniência Joia nasceu com o objetivo de oferecer cortes nobres de carnes bovinas, suínas e frango, além de uma seção completa de conveniência para seu churrasco ou dia a dia.</p>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <p>&copy; 2025 Boutique das Carnes e Conveniência Joia - Todos os direitos reservados.</p>
+    <p>Endereço: Rua Exemplo, 123 - Taubaté/SP</p>
+    <p>Contato: (12) 99999-9999 | contato@boutiquedascarnes.com.br</p>
+  </footer>
+
+</body>
+  <script src="java.Script.js"></script>
+</html>
